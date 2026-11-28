@@ -8,7 +8,7 @@ One native Hermes plugin. No tunnel, no reverse proxy, no extra port, no config 
 
 > **Heads up:** Takeover's lease is a tool-level fence, not an OS boundary. While you hold control the agent's browser tools are paused, but the browser itself is the agent's — a determined agent could still reach it through `terminal` or code execution. Don't type a secret you wouldn't trust the agent with.
 
-![Takeover demo — banner → Take over → live Chrome view → Hand back](docs/takeover-demo.gif)
+![Takeover demo — banner → Take over → live Chrome view → Hand back](https://raw.githubusercontent.com/shoumikgoswami/Hermes-takeover/main/docs/takeover-demo.gif)
 
 ## Install
 
@@ -42,7 +42,7 @@ Remove anytime: `hermes plugins remove takeover` — its service and the Screen 
 agent → request_takeover → takeover_core (lease, setup, fence)
                                     ├─ hermes-webui: noVNC over long-poll HTTP (rides your WebUI auth, no extra port)
                                     ├─ dashboard: real WebSocket (single-use ticket)
-                                    └─ Desktop: plugin_events → Desktop's own Screen pane
+                                    ├─ Desktop: plugin_events → Desktop's own Screen pane
                                     └─ Bot Desktop lease file ↔ loopback sidecar (127.0.0.1:17901) ↔ Xvnc ↔ agent's Chrome
 ```
 
@@ -93,7 +93,7 @@ hermes takeover status --help
 
 ## Feedback
 
-Ideas, bugs, questions: open an issue, or mention `@shoumikgoswami` on X / Medium.
+Ideas, bugs, or questions: tag `@shoumikgoswami` on X or mail [`takeover@shoumikgoswami.com`](mailto:takeover@shoumikgoswami.com). Or open an issue on this repo.
 
 ---
 
